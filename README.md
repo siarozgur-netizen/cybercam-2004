@@ -14,6 +14,10 @@
 
 ---
 
+![CyberCam image pipeline](docs/images/cybercam-pipeline.svg)
+
+> The image pipeline shows planned firmware stages.
+
 ## The idea
 
 CyberCam 2004 is a compact digital-camera concept inspired by the look and feel of early consumer webcams. The project prioritizes a distinctive photographic character over a conventional high-resolution camera experience.
