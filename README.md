@@ -66,6 +66,10 @@ The selected modules and memory configuration will be recorded more precisely as
 
 Planned directories include firmware, image-processing experiments, hardware notes, and sample output. Code and results will be added as they are verified on the target board.
 
+## Engineering notes
+
+- [Hardware and firmware plan](docs/hardware-and-firmware-plan.md): component record, image pipeline, bring-up milestones, and open engineering questions.
+
 ## About
 
 A personal camera project combining embedded development, image processing, and a deliberately nostalgic visual direction.
